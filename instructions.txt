@@ -1,0 +1,67 @@
+COBOLT - EASY INSTRUCTIONS
+==========================
+
+OPEN COBOLT
+1. Open the build folder.
+2. Right-click cobolt.exe and choose "Run as administrator".
+3. Click Yes if Windows asks.
+4. Enter the Spoofer license key when prompted. Online verification is required.
+   The accepted key is saved encrypted and checked on every launch.
+   A key bound to another device is rejected; request an HWID reset from its issuer.
+
+At launch, cobolt automatically closes ROBRUN, Steam, EAC/EOS and related
+launcher, overlay and crash-reporter processes.
+
+USING THE MENU
+- Type a menu number, then press Enter.
+- After reading a result, press Enter to return to the menu.
+- In an options screen, enter an option number to switch it ON or OFF.
+- Enter 0 to leave an options screen. Enter 0 at the main menu to exit.
+
+VIEW INFORMATION
+1 = Hardware Snapshot: show current hardware identifiers.
+7 = Leak Scanner: show checks marked OK, WARN or LEAK.
+10 = Show logs. Use 11 to show warnings and errors only.
+
+RUN AN OPERATION
+1. Open 2 (Spoof options) and review what is selected. Enter 0 to go back.
+   Permanent mode and Rotate identity start ON. TPM starts OFF.
+   Permanent mode sets up automatic application at Windows startup.
+   Rotate identity ON creates a new profile; OFF reuses the stored profile.
+2. Choose 16 to turn "System changes" ON, then press Enter.
+3. Choose 3 to run the selected spoof options.
+4. Wait for the final status. Press Enter to return to the menu.
+
+System changes start OFF every time cobolt opens. Menu 16 enables the
+operations below for this session; it does not run them by itself.
+
+CLEANER AND RESTORE
+4 = Choose cleaner options. Enter 0 to return.
+5 = Run selected trace cleanup.
+6 = Run deep cleanup.
+8 = Disable automatic application at Windows startup.
+9 = Restore available backups.
+
+Menus 3, 5, 6, 8 and 9 require System changes ON and Administrator access.
+Menu 8 does not restore identifiers. Menu 9 may restore only part of the
+settings if backups are missing; it does not recover deleted files.
+
+OTHER MENU CHOICES
+12 = Clear the log shown in memory; keep the saved log file.
+13 = Show the saved log file's location.
+14 = Open the saved log file.
+15 = Copy the logs to the clipboard.
+16 = Turn System changes ON or OFF for this session.
+0  = Exit cobolt.
+
+IF SOMETHING FAILS
+- License errors: check the key and connection. Expired, revoked or mismatched
+  keys cannot open the menu. No network connection also denies access.
+- Windows reinstall or damaged activation storage: ask the license issuer for
+  an HWID reset. Do not delete activation data to try to bypass verification.
+- "System changes are OFF": choose 16, then retry the desired operation.
+- "Requires Administrator": exit and reopen as Administrator.
+- For other errors, use 11 to read them and 15 to copy the logs.
+- Saved log: %LOCALAPPDATA%\cobolt\spoof_debug.log
+
+Use cobolt.exe. NyxoriaSpoofer.exe is the older GUI version.
